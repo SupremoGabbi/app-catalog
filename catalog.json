@@ -1,8 +1,8 @@
 {
   "launcher": {
     "version": "1.0.2",
-    "url": "https://github.com/SupremoGabbi/app-catalog/releases/tag/launcher-1.0.2",
-    "download": "https://github.com/SupremoGabbi/app-catalog/releases/download/launcher-1.0.2/AppLauncher.exe",
+    "url": "https://github.com/SupremoGabbi/app-catalog/releases/tag/launcher-1.0.0",
+    "download": "https://github.com/SupremoGabbi/app-catalog/releases/download/launcher-1.0.0/AppLauncher.exe",
     "sha256": "DA_INSERIRE_HASH_DI_AppLauncher.exe",
     "notes": "- Il launcher ora si aggiorna da solo con il pulsante «Aggiorna ora».\n- Icona vicino all'orologio mentre il launcher è aperto.\n- Nuova opzione nelle Impostazioni per lasciarlo aperto in background.",
     "mandatory": true
