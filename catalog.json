@@ -1,0 +1,21 @@
+{
+  "launcher": {
+    "version": "1.0.3",
+    "url": "https://github.com/SupremoGabbi/app-catalog/releases/tag/launcher-1.0.0",
+    "download": "https://github.com/SupremoGabbi/app-catalog/releases/download/launcher-1.0.0/AppLauncher.exe",
+    "sha256": "DA_INSERIRE_HASH_DI_AppLauncher.exe",
+    "notes": "Aggiornamento di correzione bug.",
+    "mandatory": true
+  },
+  "apps": [
+    {
+      "id": "mc-monitor",
+      "name": "Minecraft Server Monitor",
+      "description": "Monitora in tempo reale lo stato dei tuoi server Minecraft: giocatori, versione e ping.",
+      "version": "1.0.0",
+      "url": "https://github.com/SupremoGabbi/app-catalog/releases/download/mc-monitor-1.0.0/MC_Monitor.zip",
+      "sha256": "8c83edcc5482396885b5c9bba0648eac3db9f815d8c8c62b2beea54d487532ba",
+      "entry": "MC_Monitor.exe"
+    }
+  ]
+}
