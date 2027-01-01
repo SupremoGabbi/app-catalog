@@ -43,7 +43,7 @@ Sì. Il launcher confronta ogni file con la sua impronta SHA-256 e scarta quelli
 No. Nome, impostazioni e password restano sul tuo PC. Alcune app usano internet solo per funzionare, per esempio per controllare un server Minecraft o scaricare una mod.
 
 **In che lingua sono le app?**
-**MC Server**, **Focus**, **PC Monitor** e **PassVault** sono in italiano e in inglese: la lingua si sceglie in **Impostazioni → Lingua** (in PassVault anche nella schermata di accesso). Il launcher e MC Monitor per ora sono solo in italiano.
+**MC Server**, **Focus**, **PC Monitor**, **PassVault** e **MC Monitor** sono in italiano e in inglese: la lingua si sceglie in **Impostazioni → Lingua** (in PassVault anche nella schermata di accesso). Il launcher per ora è solo in italiano.
 
 **Ho trovato un errore o ho un'idea.**
 Scrivimi nella pagina **[Issues](https://github.com/SupremoGabbi/app-catalog/issues)**: di' quale app usi, la versione e cosa è successo. Non mettere password o dati personali, perché la pagina è pubblica.
@@ -54,7 +54,7 @@ Scrivimi nella pagina **[Issues](https://github.com/SupremoGabbi/app-catalog/iss
 
 **One program to get all my apps.** Download the launcher, pick an app from the catalog and press **Installa** (Install). You can also start, update and uninstall your apps from there.
 
-> **Note:** **MC Server**, **Focus**, **PC Monitor** and **PassVault** are available in English: open **Impostazioni** (Settings) and choose **English** (in PassVault you can also do it on the login screen). The launcher and MC Monitor are currently in Italian only, so the button names below are the ones you will see on screen.
+> **Note:** **MC Server**, **Focus**, **PC Monitor**, **PassVault** and **MC Monitor** are available in English: open **Impostazioni** (Settings) and choose **English** (in PassVault you can also do it on the login screen). The launcher is currently in Italian only, so the button names below are the ones you will see on screen.
 
 ### The apps
 
