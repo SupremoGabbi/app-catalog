@@ -43,7 +43,7 @@ Sì. Il launcher confronta ogni file con la sua impronta SHA-256 e scarta quelli
 No. Nome, impostazioni e password restano sul tuo PC. Alcune app usano internet solo per funzionare, per esempio per controllare un server Minecraft o scaricare una mod.
 
 **In che lingua sono le app?**
-**MC Server** è in italiano e in inglese: si sceglie in **Impostazioni → Lingua**. Il launcher e le altre app per ora sono solo in italiano.
+**MC Server** e **Focus** sono in italiano e in inglese: la lingua si sceglie in **Impostazioni → Lingua**. Il launcher e le altre app per ora sono solo in italiano.
 
 **Ho trovato un errore o ho un'idea.**
 Scrivimi nella pagina **[Issues](https://github.com/SupremoGabbi/app-catalog/issues)**: di' quale app usi, la versione e cosa è successo. Non mettere password o dati personali, perché la pagina è pubblica.
@@ -54,7 +54,7 @@ Scrivimi nella pagina **[Issues](https://github.com/SupremoGabbi/app-catalog/iss
 
 **One program to get all my apps.** Download the launcher, pick an app from the catalog and press **Installa** (Install). You can also start, update and uninstall your apps from there.
 
-> **Note:** **MC Server** is available in English: open **Impostazioni** (Settings) and choose **English**. The launcher and the other apps are currently in Italian only, so the button names below are the ones you will see on screen.
+> **Note:** **MC Server** and **Focus** are available in English: open **Impostazioni** (Settings) and choose **English**. The launcher and the other apps are currently in Italian only, so the button names below are the ones you will see on screen.
 
 ### The apps
 
